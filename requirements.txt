@@ -1,0 +1,3 @@
+# Only needed for the Claude backend (VOICE_WRITER_BACKEND=claude).
+# The default local Ollama/Qwen backend uses the Python standard library only.
+anthropic>=0.69
